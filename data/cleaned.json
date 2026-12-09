@@ -1,0 +1,31 @@
+{
+    "title": "Global Population Analysis",
+    "source": "UN World Population Prospects 2024",
+    "population": [
+        {
+            "year": 2024,
+            "population": 8161972572,
+            "period": "projection"
+        },
+        {
+            "year": 2030,
+            "population": 8569124911,
+            "period": "projection"
+        },
+        {
+            "year": 2050,
+            "population": 9664378587,
+            "period": "projection"
+        },
+        {
+            "year": 2100,
+            "population": 10180160751,
+            "period": "projection"
+        }
+    ],
+    "statistics": {
+        "average": 9143909205.25,
+        "growth_rate": 24.726720914543158,
+        "cagr": 0.29115319491774816
+    }
+}
