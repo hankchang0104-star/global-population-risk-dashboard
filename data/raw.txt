@@ -1,1 +1,9 @@
+Source: UN World Population Prospects 2024
 
+Global Population Data
+2024: 8161972572
+2030: 8569124911
+2050: 9664378587
+2100: 10180160751
+
+Note: Population figures are projections.
