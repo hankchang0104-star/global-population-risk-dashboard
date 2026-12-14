@@ -63,3 +63,16 @@ Global Population & Geopolitical Risk Dashboard
 ## 九、作者
 
 張嘉城
+## 十、Lighthouse 網站效能測試
+
+使用 Google Chrome Lighthouse 進行手機版網站測試。
+
+| 測試項目 | 分數 |
+|---|---:|
+| Performance（效能） | 100 |
+| Accessibility（無障礙設計） | 100 |
+| Best Practices（最佳實務） | 96 |
+| SEO（搜尋引擎最佳化） | 90 |
+
+四項測試結果皆達到 90 分以上，
+顯示網站在本次測試中具有良好的整體表現。
